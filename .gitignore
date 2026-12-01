@@ -1,0 +1,61 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.python-version
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode, caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Testing, linting & type-checking caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter Notebook checkpoints & runtime
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+desktop.ini
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Documents / Reports
+PROJECT_REPORT.pdf
